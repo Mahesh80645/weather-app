@@ -1,2 +1,29 @@
-# weather-app
-Weather Forecast App is a responsive web application built using HTML, CSS, and JavaScript. It lets users search for cities and view real-time temperature, humidity, wind speed, and weather conditions. The app uses a weather API to fetch and display data dynamically, offering a simple, user-friendly experience across devices for daily weather use.
+
+# 🌦️ Weather App
+
+A simple weather application built using HTML, CSS, and JavaScript.
+
+## Features
+- Search for a city.
+- Display current temperature.
+- Show weather conditions.
+- Display humidity.
+- Display wind speed.
+
+## Technologies Used
+- HTML5
+- CSS3
+- JavaScript
+- Open-Meteo API
+
+## How to Run
+1. Download or clone this repository.
+2. Open the project folder in VS Code.
+3. Open `index.html` using Live Server.
+4. Enter a city name and click Search.
+
+## API Used
+[Open-Meteo](https://open-meteo.com/)
+
+## Author
+Mahesh
